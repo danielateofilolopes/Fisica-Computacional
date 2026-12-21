@@ -13,11 +13,11 @@ int main () {
     int N = 20000;
     
     double xA_i, xA, xA_f;
-	 double yA_i, yA, yA_f;
+	double yA_i, yA, yA_f;
     double zA_i, zA, zA_f;
 
     double xB_i, xB, xB_f;
-	 double yB_i, yB, yB_f;
+	double yB_i, yB, yB_f;
     double zB_i, zB, zB_f; 
 
     double vA_x, vA_y, vA_z;
